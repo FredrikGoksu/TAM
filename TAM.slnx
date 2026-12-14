@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TAM.ConsoleApp/TAM.ConsoleApp.csproj" />
+  <Project Path="TAM.Core/TAM.Core.csproj" />
+  <Project Path="TAM.Services/TAM.Services.csproj" />
+</Solution>
