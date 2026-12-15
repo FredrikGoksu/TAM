@@ -20,3 +20,9 @@ The user assumes responsibility for how the software is installed, configured, o
 If you cannot ensure lawful and authorized use of this software, you must not use it.
 
 Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
+# Förbättringar
+1. Skrubba onödiga data som dycker upp i deltagar listan. (Prio)
+2. Få en lista av alla aktiva och inaktiva deltagare (2)
+2. 
+99. flytta över till WinForms (för att stödja andra platformer än Windows)
