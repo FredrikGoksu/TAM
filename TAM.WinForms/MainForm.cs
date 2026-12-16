@@ -1,9 +1,8 @@
 ﻿namespace TAM.WinForms;
 
-public partial class MainForm : Form
+public partial class EmptyForm : Form
 {
-    public MainForm()
+    public EmptyForm()
     {
-        InitializeComponent();
     }
 }

@@ -130,7 +130,6 @@
             lblTitle.Size = new Size(287, 37);
             lblTitle.TabIndex = 9;
             lblTitle.Text = "Teams Activity Monitor";
-            lblTitle.Click += this.label1_Click_1;
             // 
             // label1
             // 
@@ -220,7 +219,6 @@
             lblTotalUsers.TabIndex = 7;
             lblTotalUsers.Text = "0";
             lblTotalUsers.TextAlign = ContentAlignment.MiddleCenter;
-            lblTotalUsers.Click += this.lblTotalUsers_Click;
             // 
             // pnlActiveUsers
             // 
